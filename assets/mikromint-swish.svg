@@ -1,0 +1,25 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="swishBlue" x1="140" y1="120" x2="1000" y2="700" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#69A7D6" stop-opacity="0.15"/>
+      <stop offset="0.45" stop-color="#69A7D6" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#2F5F8F" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="swishOrange" x1="220" y1="60" x2="1050" y2="760" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F39B31" stop-opacity="0.08"/>
+      <stop offset="0.5" stop-color="#F39B31" stop-opacity="0.92"/>
+      <stop offset="1" stop-color="#F39B31" stop-opacity="0.12"/>
+    </linearGradient>
+    <filter id="blur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="800" fill="white" fill-opacity="0"/>
+  <path d="M-40 620C160 480 250 360 392 290C530 223 663 249 782 160C886 82 987 88 1188 22" stroke="url(#swishBlue)" stroke-width="36" stroke-linecap="round"/>
+  <path d="M-30 658C153 538 256 455 401 388C560 314 673 338 800 256C944 164 1037 166 1230 94" stroke="url(#swishOrange)" stroke-width="22" stroke-linecap="round"/>
+  <path d="M-20 710C165 612 256 522 374 464C486 408 606 416 708 365C855 292 968 286 1210 198" stroke="#69A7D6" stroke-width="10" stroke-linecap="round" stroke-opacity="0.55"/>
+  <circle cx="234" cy="212" r="132" fill="#69A7D6" fill-opacity="0.08" filter="url(#blur)"/>
+  <circle cx="958" cy="598" r="166" fill="#F39B31" fill-opacity="0.08" filter="url(#blur)"/>
+  <path d="M156 126L228 126" stroke="#F39B31" stroke-width="8" stroke-linecap="round"/>
+  <path d="M972 124L1084 124" stroke="#69A7D6" stroke-width="8" stroke-linecap="round"/>
+</svg>

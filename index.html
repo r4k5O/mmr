@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="MikroMint Robotics ist die Kooperation von Rosslight Robotics und MikroMINT: Robotik, Bildung und praxisnahe MINT-Projekte aus Rostock."
+    />
+    <title>MikroMint Robotics</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="noise" aria-hidden="true"></div>
+    <header class="topbar">
+      <a class="brand" href="#start" aria-label="MikroMint Robotics Startseite">
+        <span class="brand-mark" aria-hidden="true">
+          <span class="brand-letter brand-letter--orange">M</span>
+          <span class="brand-letter brand-letter--blue">M</span>
+          <span class="brand-letter brand-letter--rosslight">R</span>
+        </span>
+        <span class="brand-copy">
+          <strong>MikroMint Robotics</strong>
+          <span>Rosslight Robotics x MikroMINT</span>
+        </span>
+      </a>
+
+      <nav class="nav">
+        <a href="#start">Start</a>
+        <a href="#kooperation">Kooperation</a>
+        <a href="#beteiligte">Beteiligte</a>
+        <a class="nav-cta" href="mailto:info@mikromint.de?subject=MikroMint%20Robotics%20Anfrage">Kontakt</a>
+      </nav>
+    </header>
+
+    <main id="start">
+      <section class="hero section">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">MikroMint Robotics</p>
+          <h1>Robotik, die Lernen in Bewegung bringt.</h1>
+          <p class="lede">
+            MikroMint Robotics verbindet die Robotik-Expertise von Rosslight Robotics
+            mit der MINT-Arbeit von MikroMINT. Gemeinsam entstehen Lernorte,
+            Projekte und Robotik-Formate, die man anfassen und verstehen kann.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button primary" href="#kooperation">Mehr erfahren</a>
+            <a class="button secondary" href="mailto:info@mikromint.de?subject=MikroMint%20Robotics%20Anfrage">
+              Projekt anfragen
+            </a>
+          </div>
+
+          <ul class="hero-points">
+            <li>Kooperation aus Rostock</li>
+            <li>Praxisnahe Robotik-Formate</li>
+            <li>MINT-Bildung mit Wirkung</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="visual-frame visual-frame--large">
+            <img src="assets/IMG_1909.webp" alt="Robotik-Arena mit kleinem Wettbewerbsroboter" />
+          </div>
+          <div class="visual-frame visual-frame--small">
+            <img
+              src="assets/Timeline 1_01_00_34_07.webp"
+              alt="Robotik-Arm in einer Arena-Szene"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section class="launch section">
+        <div class="section-heading reveal">
+          <p class="section-label">Video</p>
+          <h2>Projektfilm</h2>
+        </div>
+
+        <div class="launch-stage reveal">
+          <div class="launch-player" data-player>
+            <video class="launch-video" playsinline preload="metadata" poster="assets/IMG_1909.webp">
+              <source src="assets/mikromint-launch.mp4" type="video/mp4" />
+              Dein Browser unterstützt das Video-Element nicht.
+            </video>
+
+            <button class="launch-player__overlay" type="button" data-play-toggle aria-label="Video abspielen">
+              <span class="launch-player__overlay-ring" aria-hidden="true"></span>
+              <svg class="launch-player__overlay-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M8 5v14l11-7z" />
+              </svg>
+            </button>
+
+            <div class="launch-controls" aria-label="Videosteuerung">
+              <button class="launch-control" type="button" data-play-toggle aria-label="Video abspielen oder pausieren">
+                <svg class="launch-control__icon launch-control__icon--play" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M8 5v14l11-7z" />
+                </svg>
+                <svg class="launch-control__icon launch-control__icon--pause" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M7 5h4v14H7zM13 5h4v14h-4z" />
+                </svg>
+              </button>
+
+              <div class="launch-time" aria-label="Videolaufzeit">
+                <span data-current>0:00</span>
+                <span class="launch-time__sep">/</span>
+                <span data-duration>0:00</span>
+              </div>
+
+              <input class="launch-progress" type="range" min="0" max="1000" value="0" step="1" data-progress aria-label="Video vor- oder zurückspulen" />
+
+              <button class="launch-control" type="button" data-mute-toggle aria-label="Ton stummschalten">
+                <svg class="launch-control__icon launch-control__icon--volume" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M4 9v6h4l5 4V5L8 9H4z" />
+                  <path d="M16 8.5a4.5 4.5 0 0 1 0 7" />
+                  <path d="M18 6.5a8 8 0 0 1 0 11" />
+                </svg>
+                <svg class="launch-control__icon launch-control__icon--mute" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M4 9v6h4l5 4V5L8 9H4z" />
+                  <path d="M16 9l5 6M21 9l-5 6" />
+                </svg>
+              </button>
+
+              <button class="launch-control" type="button" data-fullscreen-toggle aria-label="Vollbild">
+                <svg class="launch-control__icon launch-control__icon--fullscreen" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M9 4H4v5M15 4h5v5M4 15v5h5M20 15v5h-5" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="kooperation" class="section">
+        <div class="section-heading reveal">
+          <p class="section-label">Kooperation</p>
+          <h2>Bildung und Robotik zusammen gedacht.</h2>
+        </div>
+
+        <div class="card intro-card reveal">
+          <p>
+            Rosslight Robotics bringt Arena- und Robotik-Know-how ein, MikroMINT die
+            Bildungsarbeit, Vernetzung und Erfahrung aus Schülerforschungszentren.
+            Das Ergebnis ist ein Format, das Technik sichtbar macht und Lernende direkt
+            ins Tun bringt.
+          </p>
+        </div>
+
+        <div class="feature-grid info-grid">
+          <article class="feature-card reveal">
+            <span class="feature-icon">01</span>
+            <h3>Robotik erleben</h3>
+            <p>Praxisnahe Formate mit Sensorik, Steuerung und Testfeldern zum direkten Ausprobieren.</p>
+          </article>
+          <article class="feature-card reveal">
+            <span class="feature-icon">02</span>
+            <h3>MINT verankern</h3>
+            <p>Bildungsarbeit, die Technik mit Lernen, Forschung und regionaler Vernetzung verbindet.</p>
+          </article>
+          <article class="feature-card reveal">
+            <span class="feature-icon">03</span>
+            <h3>Gemeinsam wachsen</h3>
+            <p>Ein Projektaufbau, der vom Einstieg bis zur eigenen Arena und zum Wettbewerb mitgeht.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="beteiligte" class="section participants">
+        <div class="section-heading reveal">
+          <p class="section-label">Beteiligte</p>
+          <h2>Alle am Projekt beteiligten Partner.</h2>
+        </div>
+
+        <div class="participants-grid">
+          <article class="participant-card reveal">
+            <img src="assets/rosslight robotics.webp" alt="Rosslight Robotics Logo" loading="lazy" />
+            <h3>Rosslight Robotics</h3>
+            <p>Robotik- und Arena-Kompetenz für konkrete technische Umsetzung und Wettbewerbsnähe.</p>
+          </article>
+          <article class="participant-card reveal">
+            <img src="assets/MikroMINT-Schrift.png" alt="MikroMINT Logo" loading="lazy" />
+            <h3>MikroMINT</h3>
+            <p>MINT-Bildung, Schülerforschungszentrum und regionale Vernetzung mit pädagogischem Fokus.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="ort" class="section">
+        <div class="section-heading reveal">
+          <p class="section-label">Ort</p>
+          <h2>Das Schülerforschungszentrum als Standort und möglicher Treffpunkt.</h2>
+        </div>
+
+        <div class="card location-card reveal">
+          <div class="location-copy">
+            <p>
+              Hier ist das Schülerforschungszentrum Rostock verortet. Ob dort später
+              eine Demonstration, eine Abholung oder ein anderer Termin stattfindet,
+              ist noch offen. Der Standort selbst ist aber bereits klar eingeplant.
+            </p>
+          </div>
+
+          <div class="map-card">
+            <iframe
+              title="SFZ Rostock Karte"
+              style="width: 100%; height: 100%; border: 0;"
+              allowfullscreen
+              allow="geolocation"
+              src="https://umap.openstreetmap.de/de/map/mikromint-hauptsitz_136590?scaleControl=false&miniMap=false&scrollWheelZoom=false&zoomControl=true&editMode=disabled&moreControl=true&searchControl=null&tilelayersControl=null&embedControl=false&datalayersControl=true&onLoadPanel=none&captionBar=false&captionMenus=true"
+            ></iframe>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <img src="assets/MikroMINT-Schrift.png" alt="MikroMINT Logo" loading="lazy" />
+      <p>MikroMint Robotics ist eine Kooperation zwischen Rosslight Robotics und MikroMINT.</p>
+    </footer>
+
+    <script src="scripts.js"></script>
+  </body>
+</html>
